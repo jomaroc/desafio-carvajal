@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="preLoad()">
+    <div class="tabla">
+        <table border="1">
+            <tr>
+                <td>
+                    <h2>Joke</h2>
+                </td>
+                <td>
+                    <h2>Fox</h2>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <div id="joke">Joke</div>
+                </td>
+                <td>
+                    <div id="fox">Fox</div>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="button" value="Cambiar de chiste" onclick="changeJoke()" /></td>
+                <td><input type="button" value="Cambiar de imagen" onclick="changeFox()" /></td>
+            </tr>
+        </table>
+    </div>
+
+
+</body>
+
+</html>
